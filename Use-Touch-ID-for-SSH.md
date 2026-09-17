@@ -1,4 +1,4 @@
-<img alt="Touch ID Sudo" src="https://raw.githubusercontent.com/timostaab/timostaab/92436d2a0b9edc3d88d02780e655ffd68ca723ff/assets/Touch-ID-Sudo.png" width="256">
+<img alt="Touch ID SSH" src="https://raw.githubusercontent.com/timostaab/timostaab/92436d2a0b9edc3d88d02780e655ffd68ca723ff/assets/Touch-ID-SSH.png" width="256">
 
 macOS's Secure Enclave can generate and store a hardware-backed SSH key, protected by Touch ID. Use the `sc_auth` command-line tool to create and manage these identities.
 
