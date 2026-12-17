@@ -20,7 +20,7 @@ Container {
 }
 ```
 
-The parser infers the types from the surrounding structure, so explicit type annotations are not required.The `...` placeholder indicates where an optional type annotation may be provided; if omitted, the parser automatically infers the correct type.
+The parser infers the types from the surrounding structure, so explicit type annotations are not required. The `...` placeholder indicates where an optional type annotation may be provided; if omitted, the parser automatically infers the correct type.
 
 ### Mapping Existing Rust Types
 
